@@ -1,54 +1,28 @@
-<img src="https://raw.githubusercontent.com/PradyumnaKrishna/PradyumnaKrishna/master/logo.svg" align="right" height="50" width="50"/>
+<p align="center"><img src="docs/images/cover.png" alt="Colab Hacks" width="100%" /></p>
 
-# Colab Hacks [![License: MIT][License-Badge]](LICENSE.md)
-Simple Hacks for Google Colaboratory to boost your productivity and help you to perform daily tasks.
+# Colab Hacks
 
+![Notebook archive](https://img.shields.io/badge/Notebook%20archive-245B79?style=flat-square) ![Reference only](https://img.shields.io/badge/Reference%20only-594495?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-106554?style=flat-square)
 
-## [Colab RDP](Colab%20RDP/Colab%20RDP.ipynb) &nbsp;&nbsp; [![Open in Colab][Colab Badge]][RDP Notebook] [![RDP Issues][RDP Issues]](https://github.com/PradyumnaKrishna/Colab-Hacks/issues/labels/Colab%20RDP)
+A reference copy of [Pradyumna Krishna’s Colab Hacks](https://github.com/PradyumnaKrishna/Colab-Hacks). The original notebooks show how people used hosted notebook environments for general computing tasks.
 
-Colab RDP is used to get **Remote Connection** to Google Colaboratory with graphic user interface. It can be used to boost your productivity and you can perform heavy task without any worries.
+[Colab usage limits](https://research.google.com/colaboratory/faq.html#limitations-and-restrictions) · [Upstream discussion](https://github.com/PradyumnaKrishna/Colab-Hacks/issues/91) · [MIT license](LICENSE.md)
 
-<br />
+## Read before opening a notebook
 
-## [Code Server](Code%20Server/Code%20Server.ipynb) &nbsp;&nbsp; [![Open in Colab][Colab Badge]][Code Notebook] [![Code Issues][Code Issues]](https://github.com/PradyumnaKrishna/Colab-Hacks/issues/labels/Code%Server)
-Code Server is used to launch **VSCode** on browser using Agro Tunnel in Google Colaboratory which gives you better coding experience and you can use it for write code.
+> [!WARNING]
+> The upstream project flags these workflows as incompatible with Colab's usage restrictions. Running them can lead to account restrictions. Treat these files as historical examples and leave the cells unexecuted.
 
-<br />
+## Collection
 
-## [Torrent Downloader](Torrent%20Downloader/Torrent%20Downloader.ipynb) &nbsp;&nbsp; [![Open in Colab][Colab Badge]][Torrent Notebook] [![Torrent Issues][Torrent Issues]](https://github.com/PradyumnaKrishna/Colab-Hacks/issues/labels/Torrent%20Downloader)
-Torrent Downloader is **Colab based Torrent Downloader** in which you doesn't need any torrent client only just a google account for downloading and storing downloaded torrents into google drive.
+| Folder | Historical subject |
+| --- | --- |
+| `Colab RDP/` | Remote desktop sessions |
+| `Code Server/` | Browser-hosted development environments |
+| `Torrent Downloader/` | Peer-to-peer transfers |
 
-<br />
+For current notebook projects, use [Google's Colab guide](https://colab.research.google.com/) and review the policies for your runtime. This fork makes no compatibility claims for the archived examples.
 
-### Colab Threatens to Ban, Why?
+## Attribution
 
-**Recent changes in Colaboratory T&C prohibits the following actions and could result in ban from colab[^1].**
-
-- file hosting, media serving, or other web service offerings not related to interactive compute with Colab
-- downloading torrents or engaging in peer-to-peer file-sharing
-- using a remote desktop or SSH
-- connecting to remote proxies
-- mining cryptocurrency
-- running denial-of-service attacks
-- password cracking
-- using multiple accounts to work around access or resource usage restrictions
-
-The changes are made because resources in Colab are prioritized for interactive use cases.
-
-This means all the notebooks present in this repository are prohibited and use with your own risk. To discuss, follow up on issue [#91](https://github.com/PradyumnaKrishna/Colab-Hacks/issues/91).
-
-
-### Support
-1.  **Star this repository**
-2.  **Promote this repository**
-3.  **Contribute to this repository**
-
-[Colab Badge]:          https://colab.research.google.com/assets/colab-badge.svg
-[License-Badge]:        https://img.shields.io/badge/License-MIT-blue.svg
-[RDP Issues]:           https://img.shields.io/github/issues/PradyumnaKrishna/Colab-Hacks/Colab%20RDP?label=Issues
-[RDP Notebook]:         https://colab.research.google.com/github/PradyumnaKrishna/Colab-Hacks/blob/master/Colab%20RDP/Colab%20RDP.ipynb
-[Code Issues]:          https://img.shields.io/github/issues/PradyumnaKrishna/Colab-Hacks/Code%20Server?label=Issues
-[Code Notebook]:        https://colab.research.google.com/github/PradyumnaKrishna/Colab-Hacks/blob/master/Code%20Server/Code%20Server.ipynb
-[Torrent Issues]:       https://img.shields.io/github/issues/PradyumnaKrishna/Colab-Hacks/Torrent%20Downloader?label=Issues
-[Torrent Notebook]:     https://colab.research.google.com/github/PradyumnaKrishna/Colab-Hacks/blob/master/Torrent%20Downloader/Torrent%20Downloader.ipynb
-[^1]:                   https://research.google.com/colaboratory/faq.html#limitations-and-restrictions
+The original notebooks are by Pradyumna Krishna. The [copyright and license](LICENSE.md) remain with the source. See the [contribution guide](CONTRIBUTING.md) for project conventions.
